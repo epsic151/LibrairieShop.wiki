@@ -1,2 +1,1 @@
-![](https://live.pics.io/#connect/hdv1l3tiozxxgvrjqk1uac3di)
-![](http://omo.io/image/7Mg)
+![](http://omo.io/images/2016/11/18/processus_developpement.png)
